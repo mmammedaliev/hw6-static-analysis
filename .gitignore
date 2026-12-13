@@ -1,0 +1,10 @@
+.venv/
+.deps/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+static-analysis.md
+server/logs/
+/server/accounts.*
+/.black-deps/
+/.runtime/
